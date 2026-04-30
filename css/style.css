@@ -1,0 +1,13 @@
+body{
+font-family:Arial;
+margin:40px;
+}
+
+input{
+padding:6px;
+width:250px;
+}
+
+button,input[type=submit]{
+padding:8px 15px;
+}
